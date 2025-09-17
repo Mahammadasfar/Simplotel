@@ -1,0 +1,106 @@
+@media (max-width: 1200px) {
+  .first-section .fs-left h3 {
+    font-size: 1.8rem;
+  }
+
+  .first-section .fs-left p {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 992px) {
+  .second-section .img-3 {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+  }
+
+  .second-section .img-2 {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+  }
+
+  .second-section .img-3 {
+    height: 320px;
+    object-fit: cover;
+    width: 100%;
+  }
+
+  .second-section .img-wrap {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 768px) {
+  header nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .first-section {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .first-section .fs-left,
+  .first-section .fs-right {
+    width: 100%;
+  }
+
+  .first-section .fs-left-wrap {
+  padding: 2rem;
+}
+
+  .first-section .fs-right img {
+    height: 50vh;
+  }
+
+  .second-section .ss-wrap {
+    flex-direction: column;
+  }
+  .second-section .ss-right,
+  .second-section .ss-left {
+    width: 100%;
+  }
+
+  .second-section .ss-right {
+    display: flex;
+    justify-content: center;
+  }
+
+  .second-section .img-wrap {
+    flex-direction: column;
+    margin-bottom: 1rem;
+  }
+
+  .second-section .img-3 {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+  }
+
+  .second-section .img-2 {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+  }
+
+  .second-section .img-3 {
+    height: 320px;
+    object-fit: cover;
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .first-section .fs-left h3 {
+    font-size: 1.3rem;
+  }
+
+  .first-section .fs-left p {
+    font-size: 0.85rem;
+  }
+}
